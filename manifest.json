@@ -6,6 +6,7 @@
 "background_color": "#000000",
 "theme_color": "#000000",
 "orientation": "portrait",
+"description": "Nova Rush",
 "icons": [
 {
 "src": "icona.png",
