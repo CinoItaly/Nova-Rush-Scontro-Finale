@@ -4,9 +4,11 @@
   "short_name": "Nova Rush",
   "description": "Difendi la Terra dalla flotta aliena in uno sparatutto arcade 3D con 20 settori, 60 ondate e 20 boss.",
   "lang": "it",
+  "dir": "ltr",
   "start_url": "/Nova-Rush-Scontro-Finale/index.html",
   "scope": "/Nova-Rush-Scontro-Finale/",
   "display": "standalone",
+  "orientation": "any",
   "theme_color": "#020413",
   "background_color": "#020413",
   "categories": [
@@ -25,6 +27,22 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshots/menu.jpg",
+      "sizes": "540x960",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Nova Rush • Menu di gioco in verticale"
+    },
+    {
+      "src": "./screenshots/aurora.jpg",
+      "sizes": "960x540",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Prima ondata aliena nel settore Aurora"
     }
   ]
 }
