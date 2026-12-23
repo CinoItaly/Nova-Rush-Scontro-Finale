@@ -1,8 +1,30 @@
 {
+  "id": "/Nova-Rush-Scontro-Finale/index.html",
   "name": "Nova Rush Scontro Finale",
   "short_name": "Nova Rush",
-  "start_url": "./index.html",
+  "description": "Difendi la Terra dalla flotta aliena in uno sparatutto arcade 3D con 20 settori, 60 ondate e 20 boss.",
+  "lang": "it",
+  "start_url": "/Nova-Rush-Scontro-Finale/index.html",
+  "scope": "/Nova-Rush-Scontro-Finale/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000"
+  "theme_color": "#020413",
+  "background_color": "#020413",
+  "categories": [
+    "games"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }

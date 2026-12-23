@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nova Rush Scontro Finale</title>
+  <meta name="theme-color" content="#020413">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center;
+      color: #fff; background: radial-gradient(ellipse at 75% 100%, #102658, transparent 63%), #020413;
+      font: 1.1rem/1.5 system-ui, sans-serif; text-align: center; padding: 2rem 1rem }
+    main { max-width: 32rem }
+    h1 { font: italic 950 clamp(3rem,11vw,5.25rem)/1 system-ui,sans-serif; margin: .4em 0; letter-spacing: -.05em }
+    h1 span { color: #ff3654 }
+    h1 small { display: block; font: bold .23em/1.6 system-ui,sans-serif; letter-spacing: .22em; color: #9de7ff; margin-top: .5em }
+    p { color: #d3e2fa; margin: 1.4em auto; max-width: 31ch }
+    a { display: inline-block; font-weight: 800; text-decoration: none; padding: .8em 2em;
+      color: white; background: #c30c36; border-radius: .4em }
+    a:focus-visible { outline: 3px solid #91ebff; outline-offset: .3em }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="./icons/icon-192.png" alt="" width="128" height="128">
+    <h1>NOVA <span>RUSH</span><small>SCONTRO FINALE</small></h1>
+    <p>Difendi la Terra dalla flotta aliena. Affronta 60 ondate e 20 boss.</p>
+    <a href="./index.html">Apri il gioco</a>
+  </main>
+<script>
+if ("serviceWorker" in navigator && window.isSecureContext && location.protocol !== "file:") {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js", {scope: "./"}).catch(error => console.warn("PWA", error));
+  }, {once: true});
+}
+</script>
+</body>
+</html>
